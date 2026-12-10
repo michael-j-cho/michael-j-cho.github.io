@@ -97,8 +97,8 @@ const websiteSchema = {
         </div>
 
         <!-- Profile Image & Socials -->
-        <div class="flex shrink-0 flex-col items-center gap-6">
-          <div class="relative">
+        <div class="flex w-full max-w-80 shrink-0 flex-col items-center gap-6 md:w-64">
+          <div class="relative w-full">
             <div
               class="bg-primary/10 absolute -inset-2 rounded-3xl blur-2xl"
               aria-hidden="true"
@@ -107,11 +107,11 @@ const websiteSchema = {
             <img
               src="/profile.jpg"
               alt={SITE.title}
-              class="relative size-80 rounded-2xl object-cover grayscale transition-all duration-300 hover:grayscale-0 md:size-64"
+              class="relative aspect-square w-full rounded-2xl object-cover grayscale transition-all duration-300 hover:grayscale-0"
             />
           </div>
 
-          <!-- Social Icons -->
+          <!-- Profile Links -->
           <div class="w-full">
             <ul
               class="flex flex-wrap items-center justify-center gap-2"
@@ -122,10 +122,8 @@ const websiteSchema = {
                   <li>
                     <Link
                       href={href}
-                      aria-label={label}
-                      title={label}
                       class={
-                        buttonVariants({ variant: 'outline', size: 'icon' }) +
+                        buttonVariants({ variant: 'outline', size: 'sm' }) +
                         ' bg-background/80 backdrop-blur-sm'
                       }
                       external={
@@ -138,7 +136,9 @@ const websiteSchema = {
                           'lucide:message-circle-question'
                         }
                         class="size-4"
+                        aria-hidden="true"
                       />
+                      <span>{label}</span>
                     </Link>
                   </li>
                 ))

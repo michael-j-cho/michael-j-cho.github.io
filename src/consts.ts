@@ -61,7 +61,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     href: '/files/cv-full.pdf',
-    label: 'CV',
+    label: 'Full CV',
   },
   // {
   //   href: 'https://twitter.com/username',
@@ -80,7 +80,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
 export const ICON_MAP: IconMap = {
   Website: 'lucide:globe',
   GitHub: 'lucide:github',
-  CV: 'lucide:file-user',
+  'Full CV': 'lucide:file-user',
   LinkedIn: 'lucide:linkedin',
   'Google Scholar': 'academicons:google-scholar',
   Twitter: 'lucide:twitter',
