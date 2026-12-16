@@ -4,7 +4,7 @@ export const SITE: Site = {
   title: 'Michael Cho',
   description:
     'Ph.D. candidate at Georgia Tech building machine learning for wearable cardiomechanical sensing, and Applied Machine Learning Scientist Co-op at WHOOP.',
-  href: 'https://michaelcho.info',
+  href: 'https://mcho.dev',
   author: 'michael',
   locale: 'en-US',
   featuredPostCount: 2,

@@ -16,10 +16,10 @@ The skill verifies facts, checks for duplicate/preprint entries, preserves autho
 
 | Content | Source | Published location |
 |---|---|---|
-| Publications | `src/data/publications.json` | [/publications/](https://michaelcho.info/publications/) |
-| News | `src/data/news.json` | [/news/](https://michaelcho.info/news/) and homepage excerpts |
-| Short CV | [curriculum-vitae-2p](https://github.com/michael-j-cho/curriculum-vitae-2p), `cv.tex` + `mycitations.bib` | [/files/cv.pdf](https://michaelcho.info/files/cv.pdf) |
-| Full CV | [curriculum-vitae](https://github.com/michael-j-cho/curriculum-vitae), `cv.tex` + `mycitations.bib` | [/files/cv-full.pdf](https://michaelcho.info/files/cv-full.pdf) |
+| Publications | `src/data/publications.json` | [/publications/](https://mcho.dev/publications/) |
+| News | `src/data/news.json` | [/news/](https://mcho.dev/news/) and homepage excerpts |
+| Short CV | [curriculum-vitae-2p](https://github.com/michael-j-cho/curriculum-vitae-2p), `cv.tex` + `mycitations.bib` | [/files/cv.pdf](https://mcho.dev/files/cv.pdf) |
+| Full CV | [curriculum-vitae](https://github.com/michael-j-cho/curriculum-vitae), `cv.tex` + `mycitations.bib` | [/files/cv-full.pdf](https://mcho.dev/files/cv-full.pdf) |
 
 ```text
 CV source push → LaTeX build → PDF artifact
