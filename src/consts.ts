@@ -68,7 +68,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   //   label: 'Twitter',
   // },
   {
-    href: 'mailto:mcho314@gatech.edu',
+    href: 'mailto:me@mcho.dev',
     label: 'Email',
   },
   // {
