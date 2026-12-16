@@ -29,9 +29,9 @@ Repositories (owner `michael-j-cho`, default branch currently `main`):
 
 | Repository | Editable source | Published result |
 |---|---|---|
-| `michael-j-cho.github.io` | `src/data/publications.json`, `src/data/news.json`; Astro under `src/` | `https://michaelcho.info/` |
-| `curriculum-vitae-2p` | `cv.tex`, `mycitations.bib` | `https://michaelcho.info/files/cv.pdf` |
-| `curriculum-vitae` | `cv.tex`, `mycitations.bib` | `https://michaelcho.info/files/cv-full.pdf` |
+| `michael-j-cho.github.io` | `src/data/publications.json`, `src/data/news.json`; Astro under `src/` | `https://mcho.dev/` |
+| `curriculum-vitae-2p` | `cv.tex`, `mycitations.bib` | `https://mcho.dev/files/cv.pdf` |
+| `curriculum-vitae` | `cv.tex`, `mycitations.bib` | `https://mcho.dev/files/cv-full.pdf` |
 
 Working clones normally live under `~/Hermes/academic-profile/<repository>`. Verify paths and remotes; do not access the user's personal Syncthing store separately. Clone missing repositories with `terminal(command="gh repo clone michael-j-cho/<repository> <workspace>/<repository>")`.
 

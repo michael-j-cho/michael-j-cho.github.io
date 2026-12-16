@@ -82,7 +82,7 @@ def audit(workspace, live=False):
         require(pages == 2 if name == 'cv.pdf' else pages > 0, f'Unexpected page count for {name}: {pages}')
         print(f'PASS: repository {name}: {pages} pages.')
         if live:
-            url = 'https://michaelcho.info/files/' + name
+            url = 'https://mcho.dev/files/' + name
             request = urllib.request.Request(url, headers={'User-Agent': 'academic-profile-audit', 'Cache-Control': 'no-cache'})
             with urllib.request.urlopen(request, timeout=45) as response:
                 remote = response.read()
@@ -90,7 +90,7 @@ def audit(workspace, live=False):
             print('PASS: live PDF bytes match repository: ' + url)
     if live:
         for route in ('news/', 'publications/'):
-            with urllib.request.urlopen('https://michaelcho.info/' + route, timeout=45) as response:
+            with urllib.request.urlopen('https://mcho.dev/' + route, timeout=45) as response:
                 require(response.status == 200, 'Page request failed: ' + route)
             print('PASS: live route reachable: /' + route + ' (check requested text separately).')
 
